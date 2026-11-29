@@ -1,3 +1,7 @@
+# Install script (V0.7)
+- Fixed a coiple of typos
+- The download mechanism has been changed
+
 # V 0.9.0.3
 - Fixed a bug where whole system shell restarts when you try to run any command
 

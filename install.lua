@@ -10,11 +10,21 @@ local files = {
     "shell.lua",
     "commands.lua",
     "programs.lua",
+    "SysActions.lua",
 }
 
 -- color variables
 local white = colors.white
 local green = colors.green
+local red = colors.red
+
+-- Overwrite existing files
+local function download(url, filename)
+    if fs.exists(filename) then
+        fs.delete(filename)
+    end
+    shell.run("wget", url, filename) -- Fixed 'name' to 'filename'
+end
 
 -- settings
 os.setComputerLabel("Landawas Operating System")
@@ -24,26 +34,23 @@ term.clear()
 term.setCursorPos(1,1)
 
 -- information
-print("installer version: 0.6")
+print("installer version: 0.7")
 sleep(3)
 
 print("select install type:\nr = Release\nb = Beta\nx = Exit")
 
-type_install = read()
+type_install = string.lower(read())
+
 term.clear()
 term.setCursorPos(1,1)
 
 -- Release install
 if type_install == "r" then
-    
-    -- Instalation begun...
-    term.clear()
-    print("Welcome to LandawasOS easy installation script\nTHIS SCRIPT IS EARLY DEVELEPOMENT PLEASE IGNOR BUGS")
-    shell.run("wget https://raw.githubusercontent.com/m0d2r/LandawasOS/main/Programs/startup.lua startup.lua")
-    shell.run("wget https://raw.githubusercontent.com/m0d2r/LandawasOS/main/Programs/commands.lua commands.lua")
-    shell.run("wget https://raw.githubusercontent.com/m0d2r/LandawasOS/main/Programs/shell.lua shell.lua")
-    shell.run("wget https://raw.githubusercontent.com/m0d2r/LandawasOS/main/Programs/programs.lua programs.lua")
-    shell.run("wget https://raw.githubusercontent.com/m0d2r/LandawasOS/main/Programs/SysActions.lua SysActions.lua")
+    -- set base url (added missing opening quote)
+    local baseurl = "https://raw.githubusercontent.com/m0d2r/LandawasOS/main/Programs/"
+    for _, file in ipairs(files) do
+        download(baseurl .. file, file)
+    end
 
     -- Computer Label
     os.setComputerLabel("Landawas Operating System")
@@ -52,39 +59,50 @@ if type_install == "r" then
     term.clear()
     term.setCursorPos(1,1)
     term.setTextColor(green)
-    print("LandaWasOS has been installed sucessfuly")
+    print("LandawasOS has been installed successfully")
     term.setTextColor(white)
     sleep(1)
 
 -- Beta
 elseif type_install == "b" then
     term.clear()
-    print("Warning: This programs are for testing")
+    print("Warning: These programs are for testing")
     sleep(2)
 
-    -- Install beta begin...
-    print("Installing all beta packeges...")
-    shell.run("wget https://raw.githubusercontent.com/m0d2r/LandawasOS/main/Beta/start/startup.lua startup.lua")
-    shell.run("wget https://raw.githubusercontent.com/m0d2r/LandawasOS/main/Beta/tools/SysActions.lua SysActions.lua")
-    shell.run("wget https://raw.githubusercontent.com/m0d2r/LandawasOS/main/Beta/tools/programs.lua programs.lua")
-    shell.run("wget https://raw.githubusercontent.com/m0d2r/LandawasOS/main/Beta/start/shell.lua shell.lua")
+    -- set base url (added missing opening quote)
+    local baseurl = "https://raw.githubusercontent.com/m0d2r/LandawasOS/main/Beta/"
+    for _, file in ipairs(files) do
+        download(baseurl .. file, file)
+    end
+
     os.setComputerLabel("Landawas Operating System (BETA)")
 
     -- Copy to floppy
-    print("Install to floppy disk?")
-    Floppy_copy = read()
+    print("Install to floppy disk? (Y/N):")
+    Floppy_copy = string.lower(read())
     
     if Floppy_copy == "y" then
-        print("Installing to floppy disk...")
-        print("Before installing please backup your data...")
+        if not fs.exists("disk") then
+            term.setTextColor(red)
+            print("Error: No floppy disk detected!")
+            term.setTextColor(white)
+        else
+            print("Before installing please backup your data. Continue? (Y/N):")
+            Floppy_Install = string.lower(read())
 
-        Floppy_Install = read()
-
-        if Floppy_Install == "y" then
-            for _, file in ipairs(files) do
-                fs.copy(file, "disk/" .. file)
+            if Floppy_Install == "y" then
+                for _, file in ipairs(files) do
+                    if fs.exists(file) then
+                        if fs.exists("disk/" .. file) then
+                            fs.delete("disk/" .. file)
+                        end
+                        fs.copy(file, "disk/" .. file)
+                    end
+                end
+                term.setTextColor(green)
+                print("Installed to disk!")
+                term.setTextColor(white)
             end
-        print("Installed to disk...")
         end
     end
 
@@ -93,9 +111,16 @@ elseif type_install == "x" then
     print("Installation canceled.")
     return
 
--- Reboot
-print("Restartt Y/N:")
-reboot_re = read()
+else
+    term.setTextColor(red)
+    print("Invalid option selected.")
+    term.setTextColor(white)
+    return
+end -- Closed the main if/elseif block properly!
+
+-- Reboot prompt
+print("\nRestart Y/N:")
+reboot_re = string.lower(read())
 if reboot_re == "y" then
     os.reboot()
 else
