@@ -3,7 +3,7 @@ local white = colors.white
 local green = colors.green
 
 -- System vars
-local version = "V0.9.0.3"
+local version = "V0.9.0.3.1"
 local autor = "By m0d2r"
 
 -- Information
