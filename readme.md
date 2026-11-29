@@ -53,4 +53,4 @@
 
 ## Star History
 
-<img width="2604" height="525" alt="Star History Chart" src="https://github.com/user-attachments/assets/ccc8f8fd-a53b-47b3-a66a-118c1e20a599" />
+<img width="2604" height="2604" alt="Star History Chart" src="https://github.com/user-attachments/assets/ccc8f8fd-a53b-47b3-a66a-118c1e20a599" />
