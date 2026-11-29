@@ -1,15 +1,14 @@
--- Global color Variables
-white = colors.white
-green = colors.green
-red = colors.red
+-- True global variables accessible everywhere via _G
+_G.white = colors.white
+_G.green = colors.green
+_G.red = colors.red
 
--- Global system variables
-sys_name = "LandaWasOS"
-sys_version = "Build: 32"
-sys_autor = "By m0d2r"
+_G.sys_name = "LandaWasOS"
+_G.sys_version = "Build: 32"
+_G.sys_autor = "By m0d2r"
 
 -- Short vars
-line = "---------------------------------------------------"
+_G.line = "---------------------------------------------------"
 
 -- Doenload SysActions.lua
 term.setCursorPos(1,1)

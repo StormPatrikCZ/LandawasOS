@@ -1,3 +1,6 @@
+# Build 34
+- Fixed not working variables in whole system
+- Sysactions now uses fs.delete insead of shell.run(delete "filename")
 # V 0.9.0.3.1
 - Fixed an syntax error# Build 33
 # Build 33
