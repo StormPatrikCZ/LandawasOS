@@ -1,0 +1,18 @@
+.information {
+    background-color: red;
+    border-radius: 7px;
+    text-align: center;
+    height: 90px;
+    align-content: center;
+}
+
+button {
+    border-style: none;
+    border-radius: 5px;
+    background-color: rgb(25, 32, 47);
+    color: white;
+}
+
+h6 {
+    color: rgb(183, 183, 183);
+}
