@@ -1,20 +1,28 @@
+-- True global variables accessible everywhere via _G
+print("Loading colors...")
+_G.white = colors.white
+_G.green = colors.green
+_G.red = colors.red
+sleep(0.1)
+
+print("Loading system variables...")
+_G.sys_name = "LandaWasOS"
+_G.sys_version = "V1.0.0"
+_G.sys_autor = "By m0d2r"
+sleep(0.1)
+
 -- Short vars
-local line = "---------------------------------------------------"
+print("Loading variables...")
+_G.line = "---------------------------------------------------"
+sleep(0.1)
 
 -- Doenload SysActions.lua
 term.setCursorPos(1,1)
 print("Updating SysActions.lua...")
-shell.run("delete SysActions.lua")
+sleep(0.1)
+fs.delete("SysActions.lua")
 shell.run("wget https://raw.githubusercontent.com/m0d2r/LandawasOS/main/Beta/tools/SysActions.lua SysActions.lua")
 term.clear()
-
--- StartUp
-term.setCursorPos(1,1)
-print(line)
-term.setTextColor(green)
-print("Welcome to LandaWasOS...")
-term.setCursorPos(1,16)
-print(line)
 
 -- Start Shell
 shell.run("shell.lua")
