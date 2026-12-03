@@ -1,5 +1,2 @@
-# Install script (0.7.2)
-- File sizes now match
-
-# V 1.0.0
-- Complete Beta merge...
+# Build 36
+- New Program "Games.lua" is like a integrated hub for game stuff

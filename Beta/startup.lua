@@ -7,7 +7,7 @@ sleep(0.1)
 
 print("Loading system variables...")
 _G.sys_name = "LandaWasOS"
-_G.sys_version = "Build: 32"
+_G.sys_version = "Build: 36"
 _G.sys_autor = "By m0d2r"
 sleep(0.1)
 

@@ -9,7 +9,6 @@ sleep(0.1)
 -- Startup
 term.clear()
 term.setCursorPos(1,1)
-sleep(0.1)
 
 -- Ask
 print("Sys actions V1.1")
