@@ -1,13 +1,5 @@
-# V 0.9.0.3.2
-- LandaWas label in the shell is now in top on boot
+# Install script (0.7.2)
+- File sizes now match
 
-# Install script (V0.7.1)
-- Download size
-
-# Build 35
-### Startup
-- Boot sequence
-- Before download it now Waits 0.1 second
-### SysActions
-- boot sequence
-- added slowdown (0.1 seccond)
+# V 1.0.0
+- Complete Beta merge...

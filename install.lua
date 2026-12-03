@@ -37,7 +37,7 @@ term.setCursorPos(1,1)
 print("installer version: 0.7.1")
 sleep(3)
 
-print("select install type:\nr = Release (6,08 kB)\nb = Beta (8,73kB)\nx = Exit")
+print("select install type:\nr = Release (7,95 kB)\nb = Beta (8,96kB)\nx = Exit")
 
 type_install = string.lower(read())
 
@@ -118,7 +118,7 @@ else
     print("Invalid option selected.")
     term.setTextColor(white)
     return
-end -- Closed the main if/elseif block properly!
+end
 
 -- Reboot prompt
 print("\nRestart Y/N:")
