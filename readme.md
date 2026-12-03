@@ -35,8 +35,8 @@
 
 1. Start your ComputerCraft computer.
 2. Run the following command directly in the terminal:
-   ```sh
-   wget run https://raw.githubusercontent.com/m0d2r/LandawasOS/main/install.lua
+   ```
+   pastebin run DPjf8MuP
    ```
 3. Follow the on-screen installer prompts to finish setting up LandaWasOS.
 
