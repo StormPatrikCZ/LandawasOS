@@ -34,10 +34,10 @@ term.clear()
 term.setCursorPos(1,1)
 
 -- information
-print("installer version: 0.7")
+print("installer version: 0.7.1")
 sleep(3)
 
-print("select install type:\nr = Release\nb = Beta\nx = Exit")
+print("select install type:\nr = Release (6,08 kB)\nb = Beta (8,73kB)\nx = Exit")
 
 type_install = string.lower(read())
 
@@ -46,8 +46,10 @@ term.setCursorPos(1,1)
 
 -- Release install
 if type_install == "r" then
+
     -- set base url (added missing opening quote)
     local baseurl = "https://raw.githubusercontent.com/m0d2r/LandawasOS/main/Programs/"
+    
     for _, file in ipairs(files) do
         download(baseurl .. file, file)
     end
