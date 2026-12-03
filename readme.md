@@ -4,7 +4,7 @@
 
 **LandaWasOS** is a custom operating system designed for [ComputerCraft: Tweaked](https://tweaked.cc) — a Minecraft mod that adds programmable computers. It provides a user-friendly shell environment with built-in system utilities and an easy installation process.
 
-> ⚠️ **Note:** This project is still under active development. New features and improvements may not be released frequently—please keep that in mind.
+> Released: 4.12.2026
 
 ## Features
 
