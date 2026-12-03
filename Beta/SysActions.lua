@@ -1,18 +1,15 @@
 -- Variables
+print("Loading vars...")
 local choice
 local reboot_re
 local input_name
 local type_install
-
--- Global color/line fallbacks
-local white = _G.white or colors.white
-local green = _G.green or colors.green
-local red = _G.red or colors.red
-local line = _G.line or "---------------------------------------------------"
+sleep(0.1)
 
 -- Startup
 term.clear()
 term.setCursorPos(1,1)
+sleep(0.1)
 
 -- Ask
 print("Sys actions V1.1")
@@ -28,10 +25,15 @@ if choice == "1" then
         print("Deleting old System apps...")
 
         -- Files delete
+        print("Deleting old startup.lua")
         fs.delete("startup.lua")
+        sleep(0.1)
+        print("Deleting old SysActions.lua")
         fs.delete("SysActions.lua")
-        fs.delete("programs.lua")
+        sleep(0.1)
+        print("Deleting old shell.lua")
         fs.delete("shell.lua")
+        sleep(0.1)
         term.clear()
         
         -- Delete Notice
@@ -41,10 +43,15 @@ if choice == "1" then
         term.setTextColor(white)
         
         -- Files download
+        print("Downloading startup.lua...")
         shell.run("wget https://raw.githubusercontent.com/m0d2r/LandawasOS/main/Beta/start/startup.lua startup.lua")
+        sleep(0.1)
+        print("Downloading SysActions.lua")
         shell.run("wget https://raw.githubusercontent.com/m0d2r/LandawasOS/main/Beta/tools/SysActions.lua SysActions.lua")
-        shell.run("wget https://raw.githubusercontent.com/m0d2r/LandawasOS/main/Beta/tools/programs.lua programs.lua")
+        sleep(0.1)
+        print("Downloading shell.lua")
         shell.run("wget https://raw.githubusercontent.com/m0d2r/LandawasOS/main/Beta/start/shell.lua shell.lua")
+        sleep(0.1)
         term.setTextColor(green)
         print("Your system is up to date!")
         term.setTextColor(white)
