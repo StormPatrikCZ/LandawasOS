@@ -3,14 +3,13 @@ local white = colors.white
 local green = colors.green
 
 -- System vars
-local version = "V0.9.0.3.1"
+local version = "V0.9.0.3.2"
 local autor = "By m0d2r"
 
 -- Information
 term.clear()
-term.setCursorPos(1,16)
+term.setCursorPos(1,1)
 print("You can use progrmas to show list of programs...")
-sleep(1)
 
 -- Shell Loop
 while true do
