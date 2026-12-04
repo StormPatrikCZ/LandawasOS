@@ -35,7 +35,7 @@
 
 1. Start your ComputerCraft computer.
 2. Run the following command directly in the terminal:
-   ```
+   ```Pastebin command
    pastebin run DPjf8MuP
    ```
 3. Follow the on-screen installer prompts to finish setting up LandaWasOS.
