@@ -7,6 +7,7 @@ it is not reccomended to use that computer on daily bases only for testing pleas
 1. SysActions - Clean up mess, uninstall system and more
 2. New startup screen - Brend new startup screen
 3. Programs - shows the list of installed beta programs
+4. Games - Games.lua is a integrated games library
 
 # In testing Build-in
 1. Power - Opens a power menu
