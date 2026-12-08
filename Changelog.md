@@ -1,2 +1,4 @@
-# Build 36
-- New Program "Games.lua" is like a integrated hub for game stuff
+# Build 37
+### Messages - power
+- Instead of "action" power will now say "Your computer is shutting down/rebooting"...
+- Updated exit text in shell...

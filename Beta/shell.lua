@@ -32,8 +32,8 @@ while true do
 
     -- Program list
     elseif input == "programs" then
-        print("List of installed programs (2)")
-        print("programs.lua\nSysActions.lua")
+        print("List of installed programs (3)")
+        print("programs.lua\nSysActions.lua\nGames.lua")
 
     -- Commands list
     elseif input == "commands" then
@@ -52,12 +52,12 @@ while true do
         
         if power_input == "r" then
             term.setTextColor(_G.green)
-            print("Rebooting...")
+            print("Your computer is Rebooting...")
             sleep(1)
             os.reboot()
         elseif power_input == "s" then 
             term.setTextColor(_G.green)
-            print("Shutting down...")
+            print("Your computer is shutting down...")
             sleep(1)
             os.shutdown()
         elseif power_input == "c" then
@@ -73,7 +73,7 @@ while true do
 
     -- Exit
     elseif input == "exit" then
-        print("EXITING...")
+        print("Exiting the shell...")
         break
 
     -- Run external programs or catch unknown commands
