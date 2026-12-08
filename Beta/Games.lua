@@ -24,4 +24,5 @@ sleep(0.1)
 clear()
 cursorpos(1,1)
 print("Welcome to the Games hub")
-print
+print("There is no games to play for now...")
+print("Check for updates and try again...")

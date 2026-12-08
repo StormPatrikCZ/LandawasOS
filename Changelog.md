@@ -1,4 +1,18 @@
-# Build 37
-### Messages - power
-- Instead of "action" power will now say "Your computer is shutting down/rebooting"...
-- Updated exit text in shell...
+# V1.0.0.1
+### Shell
+- Fixed a bug where a beta notification would show after boot
+
+### SysActions
+- Removed downloads that no longer exist
+- Fixed beta downloads
+
+# Build 38
+### Games
+- Information about games is not out right now
+
+### SysActions
+- Removed the separator lines (`---------`)
+- Removed system cleanup (moved to an external file)
+- Removed downloads that no longer exist
+- Fixed beta downloads
+    
