@@ -23,7 +23,6 @@ while true do
         term.setTextColor(_G.green)
         print(_G.sys_name)
         term.setTextColor(_G.white)
-        print("BETA VERSION NOT RECOMMENDED FOR NORMAL USE")
         write(_G.sys_version .. " ")
         term.setTextColor(_G.green)
         print(_G.sys_autor)

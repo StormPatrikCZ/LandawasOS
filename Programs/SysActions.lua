@@ -43,13 +43,13 @@ if choice == "1" then
         
         -- Files download
         print("Downloading startup.lua...")
-        shell.run("wget https://raw.githubusercontent.com/m0d2r/LandawasOS/main/Beta/start/startup.lua startup.lua")
+        shell.run("wget https://raw.githubusercontent.com/m0d2r/LandawasOS/main/Beta/startup.lua startup.lua")
         sleep(0.1)
         print("Downloading SysActions.lua")
-        shell.run("wget https://raw.githubusercontent.com/m0d2r/LandawasOS/main/Beta/tools/SysActions.lua SysActions.lua")
+        shell.run("wget https://raw.githubusercontent.com/m0d2r/LandawasOS/main/Beta/SysActions.lua SysActions.lua")
         sleep(0.1)
         print("Downloading shell.lua")
-        shell.run("wget https://raw.githubusercontent.com/m0d2r/LandawasOS/main/Beta/start/shell.lua shell.lua")
+        shell.run("wget https://raw.githubusercontent.com/m0d2r/LandawasOS/main/Beta/shell.lua shell.lua")
         sleep(0.1)
         term.setTextColor(green)
         print("Your system is up to date!")
@@ -76,9 +76,7 @@ if choice == "1" then
         -- Files download
         shell.run("wget https://raw.githubusercontent.com/m0d2r/LandawasOS/main/Programs/startup.lua startup.lua")
         shell.run("wget https://raw.githubusercontent.com/m0d2r/LandawasOS/main/Programs/SysActions.lua SysActions.lua")
-        shell.run("wget https://raw.githubusercontent.com/m0d2r/LandawasOS/main/Programs/programs.lua programs.lua")
         shell.run("wget https://raw.githubusercontent.com/m0d2r/LandawasOS/main/Programs/shell.lua shell.lua")
-        shell.run("wget https://raw.githubusercontent.com/m0d2r/LandawasOS/main/Programs/commands.lua commands.lua")
         term.setTextColor(green)
         print("Your system is up to date!")
         term.setTextColor(white)
@@ -109,8 +107,6 @@ elseif choice == "2" then
 
     if choice == "y" then
         fs.delete("startup.lua")
-        fs.delete("commands.lua")
-        fs.delete("programs.lua")
         fs.delete("shell.lua")
         fs.delete("SysActions.lua")
         print("Uninstalled!")
