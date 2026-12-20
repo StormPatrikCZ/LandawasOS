@@ -1,3 +1,7 @@
+# V1.0.0.1 (FIX)
+### Systen version
+- Version update fix
+
 # V1.0.0.1
 ### Shell
 - Fixed a bug where a beta notification would show after boot
@@ -15,4 +19,3 @@
 - Removed system cleanup (moved to an external file)
 - Removed downloads that no longer exist
 - Fixed beta downloads
-    
