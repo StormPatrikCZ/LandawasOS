@@ -10,11 +10,24 @@
     color: white;
 }
 
-button {
+.github_button {
     border-style: none;
     border-radius: 5px;
     background-color: rgb(0, 0, 0);
     color: white;
+    padding: 8px 16px;
+}
+
+.youtube_button {
+    border-style: none;
+    border-radius: 5px;
+    background-color: #FF0000;
+    color: white;
+    padding: 8px 16px;
+}
+
+.youtube_button:hover {
+    background-color: #CC0000;
 }
 
 .credits {

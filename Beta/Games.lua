@@ -9,20 +9,15 @@ print("Preloading Variables...")
 local clear = term.clear
 local color = term.setTextColor
 local cursorpos = term.setCursorPos
+local Install_game = ""
 sleep(0.1)
 
--- Load games
-print("Loading games...")
-sleep(0.1)
-color(green)
+-- Games
+print("Checking games list")
+print("1. Doom by: Xella37")
+write("Select a game to install: ")
+Install_game = read()
 
--- Everything is ready
-print("Everything is loaded and ready...")
-color(white)
-sleep(0.1)
-
-clear()
-cursorpos(1,1)
-print("Welcome to the Games hub")
-print("There is no games to play for now...")
-print("Check for updates and try again...")
+if Install_game == "1" then
+    shell.run("pastebin run xLC8mABU")
+    shell.run("doom.lua")

@@ -7,14 +7,15 @@ sleep(0.1)
 
 print("Loading system variables...")
 _G.sys_name = "LandaWasOS"
-_G.sys_version = "Build: 38"
+_G.sys_version = "Build: 39"
 _G.sys_autor = "By m0d2r"
 sleep(0.1)
 
 -- Short vars
 print("Loading variables...")
-_G.line = "---------------------------------------------------"
 sleep(0.1)
+
+local tmp = "sysactins.lua.tmp"
 
 -- Doenload SysActions.lua
 term.setCursorPos(1,1)

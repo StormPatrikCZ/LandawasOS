@@ -73,7 +73,7 @@ while true do
 
     -- Exit
     elseif input == "exit" then
-        print("Exiting the shell...")
+        print("Returning to the classic shell...")
         break
 
     -- Run external programs or catch unknown commands

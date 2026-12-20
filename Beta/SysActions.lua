@@ -11,7 +11,7 @@ term.clear()
 term.setCursorPos(1,1)
 
 -- Ask
-print("Sys actions V1.1")
+print("Sys actions V1.1.1")
 print("1 = Update\n2 = Uninstall os\n3 = Clear old files\n4 = Rename computer")
 choice = read()
 
@@ -27,9 +27,11 @@ if choice == "1" then
         print("Deleting old startup.lua")
         fs.delete("startup.lua")
         sleep(0.1)
+
         print("Deleting old SysActions.lua")
         fs.delete("SysActions.lua")
         sleep(0.1)
+        
         print("Deleting old shell.lua")
         fs.delete("shell.lua")
         sleep(0.1)
@@ -45,12 +47,19 @@ if choice == "1" then
         print("Downloading startup.lua...")
         shell.run("wget https://raw.githubusercontent.com/m0d2r/LandawasOS/main/Beta/startup.lua startup.lua")
         sleep(0.1)
+
         print("Downloading SysActions.lua")
         shell.run("wget https://raw.githubusercontent.com/m0d2r/LandawasOS/main/Beta/SysActions.lua SysActions.lua")
         sleep(0.1)
+        
         print("Downloading shell.lua")
         shell.run("wget https://raw.githubusercontent.com/m0d2r/LandawasOS/main/Beta/shell.lua shell.lua")
         sleep(0.1)
+        
+        print("Downloading Games.lua")
+        shell.run("wget https://raw.githubusercontent.com/m0d2r/LandawasOS/main/Beta/Games.lua Games.lua")
+        sleep(0.1)
+
         term.setTextColor(_G.green or colors.green)
         print("Your system is up to date!")
         term.setTextColor(_G.white or colors.white)
@@ -60,9 +69,17 @@ if choice == "1" then
         print("Deleting old System apps...")
 
         -- Files delete
+        print("Deleting old startup.lua")
         fs.delete("startup.lua")
+        sleep(0.1)
+
+        print("Deleting old SysActions.lua")
         fs.delete("SysActions.lua")
+        sleep(0.1)
+        
+        print("Deleting old shell.lua")
         fs.delete("shell.lua")
+        sleep(0.1)
         term.clear()
         
         -- Delete Notice
@@ -72,9 +89,15 @@ if choice == "1" then
         term.setTextColor(_G.white or colors.white)
         
         -- Files download
+        print("Downloading startup.lua...")
         shell.run("wget https://raw.githubusercontent.com/m0d2r/LandawasOS/main/Programs/startup.lua startup.lua")
+
+        print("Downloading SysActions.lua...")
         shell.run("wget https://raw.githubusercontent.com/m0d2r/LandawasOS/main/Programs/SysActions.lua SysActions.lua")
+        
+        print("Downloading shell.lua...")
         shell.run("wget https://raw.githubusercontent.com/m0d2r/LandawasOS/main/Programs/shell.lua shell.lua")
+        
         term.setTextColor(_G.green or colors.green)
         print("Your system is up to date!")
         term.setTextColor(_G.white or colors.white)
@@ -103,10 +126,13 @@ elseif choice == "2" then
     print("Do you want to uninstall LandaWasOS? (Y/N): ")
     choice = string.lower(read())
 
+    -- Uninstallation begun
     if choice == "y" then
         fs.delete("startup.lua")
         fs.delete("shell.lua")
         fs.delete("SysActions.lua")
+        fs.delete("clean.lua")
+        fs.delete("games.lua")
         print("Uninstalled!")
     else
         print("Uninstallation canceled")
@@ -118,6 +144,9 @@ elseif choice == "3" then
     print("Do you want to install and run the cleaner? (Y/N):")
     choice = string.lower(read())
     if choice == "y" then
+        -- Install the latest clean.lua file
+        print("Updating clean.lua...")
+        sleep(0.1)
         fs.delete("clean.lua")
         shell.run("wget https://raw.githubusercontent.com/m0d2r/LandawasOS/main/Beta/clean.lua clean.lua")
         shell.run("clean.lua")
