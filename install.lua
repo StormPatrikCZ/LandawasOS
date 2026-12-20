@@ -37,7 +37,7 @@ term.setCursorPos(1,1)
 print("installer version: 0.7.1")
 sleep(3)
 
-print("select install type:\nr = Release (7,7 kB)\nb = Beta (9,91kB)\nx = Exit")
+print("select install type:\nr = Release (7,7 kB)\nb = Beta (10,114kB)\nx = Exit")
 
 type_install = string.lower(read())
 
